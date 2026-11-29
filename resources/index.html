@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dammam Flights</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<h1> Dammam Flights </h1>
+
+<div class="cards">
+        <div class="card">
+            <p class="cardstyle"> Total Flights</p> <span class="span" id="total">0</span>
+        </div>
+
+        <div class="card">
+            <p class="cardstyle"> Delayed Flights</p> <span class="span" id="delayed">0</span>
+        </div>
+
+        <div class="card">
+            <p class="cardstyle"> Cancelled Flights</p> <span class="span" id="cancelled">0</span>
+        </div>
+    </div>
+<div class="table">
+    <h2> Departures </h2>
+    <table>
+        <tr>
+        <th> FLIGHTS </th>
+        <th>AIRLINE</th>
+        <th>FROM</th>
+        <th>TO</th>
+        <th>SCHEDULED</th>
+        <th>DELAY</th>
+        <th>STATUS</th>
+        <th>GATE</th>
+        </tr>
+        <tbody id="departures-body">
+        </tbody>
+    </table>
+</div>
+<div class="charts">
+    <div class="chart-box">
+        <h3> Flights per Airline </h3>
+        <div id="airlinechart"></div>
+    </div>
+        <div class="chart-box">
+            <h3>Flights per destination</h3>
+            <div id="destination-bars"></div>
+        </div>
+    </div>
+
+<script src="jsserver.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+body {
+    font-family: Calibri, arial , sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+.card {
+    flex: 1;
+    min-width: 200px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.cardstyle {
+    display: block;
+    font-size: 16px;
+    color: #64748b;
+    text-align: left;
+    padding: 10px;
+}
+
+.span{
+    font-size: 28px;
+    font-weight: bold;
+}
+.table {
+    background-color: white;
+    border: solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow:  0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+.table h2{
+    font-size: 20px;
+    margin: auto;
+}
+table {
+    width: 100%;
+    color: #64748b;
+    padding: 12px;
+    border-bottom: solid #e2e8f0;
+}
+td {
+    padding: 14px 12px;
+    border-bottom: solid #f1f5f9;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+.charts{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+.chart-box{
+    flex=1;
+    min-width: 200px;
+    background-color: white;
+    border: #e2e8f0 solid;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow:0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.chart-box h3{
+    font-size: 18px;
+    margin: auto;
+}
+.bar-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.bar-label {
+    width: 90px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.bar-track {
+    flex: 1;
+    height: 14px;
+    background-color: #f1f5f9;
+    border-radius: 999px;
+    overflow:hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color:#881337;
+}
+
+.bar-fill.dest {
+    background-color: #334155;
+}
+
+.bar-count {
+    width: 24px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+}
