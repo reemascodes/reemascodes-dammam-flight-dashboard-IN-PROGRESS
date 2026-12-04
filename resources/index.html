@@ -1,53 +1,99 @@
-<!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dammam Flights</title>
-    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<h1> Dammam Flights </h1>
+      <body>
+         <div class="page">
 
-<div class="cards">
+    <div class="topbar">
+        <div class="search">
+            <input id="search" type="text" aria-label="Search flights" placeholder="  Search flights, gates, or destinations...">
+                </div>
+        <div class="clock">
+            Riyadh <span id="clock"> </span> KSA
+        </div>
+       </div>
+
+    <div class="titlerow">
+        <div>
+            <h1>Dammam Flights</h1>
+            <p class="subtitle">Departures from King Fahd International Airport (DMM).</p>
+        </div>
+        <div class="today">Today</div>
+    </div>
+
+        <div class="cards">
         <div class="card">
-            <p class="cardstyle"> Total Flights</p> <span class="span" id="total">0</span>
+            <p class="cardstyle">Total flights</p>
+            <span class="span" id="total">0</span>
+        </div>
+        <div class="card">
+              <p class="cardstyle">Delayed flights</p>
+            <span class="span" id="delayed">0</span>
+        </div>
+        <div class="card">
+            <p class="cardstyle">Cancelled flights</p>
+            <span class="span" id="cancelled">0</span>
+        </div>
         </div>
 
-        <div class="card">
-            <p class="cardstyle"> Delayed Flights</p> <span class="span" id="delayed">0</span>
+    <div class="table">
+        <div class="tableheader">
+            <h2> Flights Board </h2>
+            <span class="live"> Live </span>
+        </div>
+        <div class="tabs">
+            <button class="tab active">All flights</button>
+            <button class="tab">Departures</button>
+            <button class="tab">Arrivals</button>
+        </div>
+        <div class="tablewrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>Flight</th>
+                    <th>Airline</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Scheduled</th>
+                    <th>Delay</th>
+                    <th>Status</th>
+                    <th>Gate</th>
+                </tr>
+                </thead>
+                <tbody id="departures-body">
+                </tbody>
+            </table>
+          </div>
         </div>
 
-        <div class="card">
-            <p class="cardstyle"> Cancelled Flights</p> <span class="span" id="cancelled">0</span>
+    <div class="activity">
+        <div class="activityheader">
+            <h2>Flight activity</h2>
+            <div class="legend">
+                <span><span class="dot dep"></span> Departures</span>
+            </div>
+        </div>
+        <p class="bignumber"><span id="activity-count">0</span> <small>flights in this snapshot</small></p>
+        <div class="activitychart" id="activity-chart">
+        </div>
+        <div class="hours">
+            <span>00:00</span><span>03:00</span><span>06:00</span><span>09:00</span>
+            <span>12:00</span><span>15:00</span><span>18:00</span><span>21:00</span>
         </div>
     </div>
-<div class="table">
-    <h2> Departures </h2>
-    <table>
-        <tr>
-        <th> FLIGHTS </th>
-        <th>AIRLINE</th>
-        <th>FROM</th>
-        <th>TO</th>
-        <th>SCHEDULED</th>
-        <th>DELAY</th>
-        <th>STATUS</th>
-        <th>GATE</th>
-        </tr>
-        <tbody id="departures-body">
-        </tbody>
-    </table>
-</div>
-<div class="charts">
-    <div class="chart-box">
-        <h3> Flights per Airline </h3>
-        <div id="airlinechart"></div>
-    </div>
+
         <div class="chart-box">
             <h3>Flights per destination</h3>
             <div id="destination-bars"></div>
         </div>
     </div>
+
+</div>
 
 <script src="jsserver.js"></script>
 </body>
